@@ -1,0 +1,31 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+debianprep
+
+# Build and cache directories
+/bin/
+build/
+dist/
+tmp/
+vendor/
+*.log
+
+# Go module and build cache
+*.mod
+*.sum
+*.a
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp

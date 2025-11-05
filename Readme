@@ -1,0 +1,13 @@
+# 🧰 Ubuntu Server Setup CLI
+
+A lightweight Go-based command-line tool that **automates the initial setup of a fresh Ubuntu server** — including user creation, software installation, and security hardening. Whenever you connect to a new Ubuntu server, this should be the first command you run.
+
+---
+
+## 🚀 Overview
+Setting up a new Ubuntu server manually can be repetitive — updating packages, adding users, installing Docker, configuring firewalls, and more.  
+This CLI automates those steps with a few simple commands.
+
+---
+
+👉 Full documentation: danielidoko.vercel.app/debianprep
